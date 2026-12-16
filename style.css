@@ -2,13 +2,13 @@
 :root {
   --accent: #1a73e8; --accent-hover: #1662c4; --accent-soft: #e8f0fe;
   --bg: #ffffff; --raised: #f2f2f2; --line: #e5e5e5;
-  --text: #0f0f0f; --text-2: #606060;
+  --text: #0f0f0f; --text-2: #606060; --accent-on: #0b3d91; --surf: #f6f8fc;
   --radius: 16px; --wrap: 1080px;
   font-family: "Roboto", "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
   color: var(--text); background: var(--bg);
 }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #0f0f0f; --raised: #212121; --line: #303030; --text: #f1f1f1; --text-2: #aaaaaa; --accent-soft: #1b2a41; }
+  :root { --bg: #0f0f0f; --raised: #212121; --line: #303030; --text: #f1f1f1; --text-2: #aaaaaa; --accent-soft: #16294a; --accent-on: #a8c7fa; --surf: #171a21; }
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -90,15 +90,16 @@ section.alt .card { border-color: transparent; }
 .btn:hover { background: var(--accent-hover); }
 .btn.ghost { background: transparent; color: var(--accent); border: 1px solid var(--line); }
 
-/* Document pages (privacy, support) */
+/* Document pages (privacy, terms, support): same soft look as the app (preview v47) */
 .doc { padding: 56px 0 72px; }
-.doc h1 { font-size: clamp(32px, 5vw, 44px); letter-spacing: -1px; margin: 0 0 6px; line-height: 1.1; }
-.doc .updated { color: var(--text-2); margin: 0 0 32px; }
-.doc h2 { font-size: 24px; margin: 40px 0 10px; letter-spacing: -.3px; }
+.doc h1 { font-size: clamp(32px, 5vw, 44px); letter-spacing: -1px; margin: 0 0 6px; line-height: 1.1; color: var(--accent-on); }
+.doc .updated { color: var(--text-2); margin: 0 0 32px; font-size: 15px; }
+.doc h2 { font-size: 24px; margin: 40px 0 10px; letter-spacing: -.3px; color: var(--accent-on); }
+.doc h2::before { content: ""; display: inline-block; width: 4px; height: 20px; border-radius: 2px; background: var(--accent); margin-right: 10px; vertical-align: -2px; }
 .doc h3 { font-size: 18px; margin: 24px 0 6px; }
 .doc ul { padding-left: 22px; }
 .doc li { margin: 6px 0; }
-.box { background: var(--accent-soft); border-radius: 12px; padding: 18px 22px; margin: 24px 0; }
+.box { background: linear-gradient(135deg, var(--accent-soft), var(--surf)); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 22px; margin: 24px 0; }
 .box p { margin: 0; }
 .faq details { border-bottom: 1px solid var(--line); padding: 14px 0; }
 .faq summary { cursor: pointer; font-weight: 600; font-size: 18px; list-style: none; }
