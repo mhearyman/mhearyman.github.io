@@ -158,3 +158,21 @@ button.btn:disabled { opacity: .45; cursor: not-allowed; }
 .planner-join p { margin: 8px 0 12px; }
 .planner :focus-visible, .chip:focus-visible, .pbtn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 @media (max-width: 560px) { .planner { padding: 18px; } .planner-kind { flex-wrap: wrap; } }
+
+/* Get BlueTube page */
+.get-step { display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap; padding: 28px; }
+.get-step h2 { margin-bottom: 8px; font-size: clamp(24px, 3.4vw, 30px); }
+.get-step > div:nth-child(2) { flex: 1 1 320px; }
+.get-step .num { flex: 0 0 auto; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 700; font-size: 20px; }
+.btn.big { padding: 16px 30px; font-size: 19px; }
+.qr { flex: 0 0 168px; text-align: center; }
+.qr svg { width: 168px; height: 168px; border: 1px solid var(--line); border-radius: 12px; background: #fff; padding: 6px; }
+.qr p { margin: 8px 0 0; font-size: 13px; color: var(--text-2); line-height: 1.4; }
+@media (max-width: 700px) { .qr { display: none; } }
+.devs .card.mine { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft), 0 10px 30px rgba(26,115,232,.16); }
+.devs .card { scroll-margin-top: 90px; }
+.devs ol.doc-list { margin: 8px 0 14px; color: var(--text-2); font-size: 16px; padding-left: 20px; }
+.devs .soon { margin: 0; font-size: 14px; font-weight: 600; color: var(--accent-on); }
+.devs { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+.top nav a { white-space: nowrap; }
+@media (max-width: 560px) { .top .wrap { gap: 12px; } .top nav { gap: 11px; } .top nav a { font-size: 14px; } .brand { font-size: 19px; } }
