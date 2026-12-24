@@ -243,8 +243,8 @@
       "the finished files would need about " + r.storage_gb + " GB. BlueTube's own storage price is not decided yet, so it is not in these totals."]));
     root.appendChild(el("div", { class: "planner-join" }, [el("h3", null, "Start with the videos already on your phone"),
       el("p", null, "Old tapes are a project for another day. The photos and videos on your phone are at risk today, and there are usually thousands of them. " +
-        "A free BlueTube account backs them up for you, and keeps saving new ones automatically. When you are ready for the tapes, the company you choose can send the finished files straight into your BlueTube library."),
-      el("p", null, [el("a", { class: "btn", href: SIGNUP }, "Create a free account"), " ", el("a", { class: "btn ghost", href: "./#features" }, "See what BlueTube does")])]));
+        "BlueTube (free for the first month) backs them up for you, and keeps saving new ones automatically. When you are ready for the tapes, the company you choose can send the finished files straight into your BlueTube library."),
+      el("p", null, [el("a", { class: "btn", href: SIGNUP }, "Start your free month"), " ", el("a", { class: "btn ghost", href: "./#features" }, "See what BlueTube does")])]));
     root.appendChild(el("p", { class: "muted small" }, r.notes.join(" ") + " Checked " + r.checked + ". BlueTube does not sell or arrange these services, so you choose the company yourself."));
     root.appendChild(el("div", { class: "planner-actions" }, [el("button", { class: "btn ghost", onclick: function () { go(2); } }, "Change my answers"),
       el("button", { class: "btn ghost", onclick: function () { st.counts = {}; st.players = {}; go(0); } }, "Start over")]));
