@@ -210,3 +210,7 @@ button.btn:disabled { opacity: .45; cursor: not-allowed; }
 .contents ul { display: flex; flex-wrap: wrap; gap: 4px 20px; list-style: none; padding: 0; margin: 6px 0 0; }
 .contents a { display: inline-block; padding: 8px 0; color: var(--accent-on); }
 .doc h2[id] { scroll-margin-top: 80px; }
+
+/* Plans */
+.plans .price { font-size: 26px; font-weight: 800; color: var(--accent-on); margin: 4px 0 10px; }
+.plans ul { padding-left: 18px; margin: 10px 0; }
