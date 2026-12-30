@@ -125,7 +125,8 @@ footer .links { display: flex; flex-wrap: wrap; gap: 20px; margin-left: auto; }
 .planner-steps { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 18px 0; }
 .planner-steps li { padding: 6px 14px; border-radius: 999px; background: var(--raised); color: var(--text-2); font-size: 14px; font-weight: 500; }
 .planner-steps li.on { background: var(--accent); color: #fff; }
-.planner-steps li.done { background: var(--accent-soft); color: var(--accent); }
+.planner-steps li.done { background: var(--accent-soft); color: var(--accent-on); }
+.planner-join .btn.ghost { color: var(--accent-on); }
 .planner-q { font-size: 22px !important; margin-top: 8px !important; }
 .planner-kind { display: flex; align-items: center; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
 .planner-kind .grow { flex: 1; min-width: 0; }
@@ -210,3 +211,12 @@ button.btn:disabled { opacity: .45; cursor: not-allowed; }
 .contents ul { display: flex; flex-wrap: wrap; gap: 4px 20px; list-style: none; padding: 0; margin: 6px 0 0; }
 .contents a { display: inline-block; padding: 8px 0; color: var(--accent-on); }
 .doc h2[id] { scroll-margin-top: 80px; }
+
+/* Plans */
+.plans .price { font-size: 26px; font-weight: 800; color: var(--accent-on); margin: 4px 0 10px; }
+.plans ul { padding-left: 18px; margin: 10px 0; }
+
+/* Dark mode: the lighter blue keeps links and outline buttons readable (WCAG AA). */
+@media (prefers-color-scheme: dark) {
+  a:not(.btn), .btn.ghost, button.btn.ghost, .pbtn { color: var(--accent-on); }
+}
