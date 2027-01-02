@@ -220,3 +220,6 @@ button.btn:disabled { opacity: .45; cursor: not-allowed; }
 @media (prefers-color-scheme: dark) {
   a:not(.btn), .btn.ghost, button.btn.ghost, .pbtn { color: var(--accent-on); }
 }
+
+/* Very narrow phones: keep "Members: sign in" and the menu on the screen. */
+@media (max-width: 380px) { .top .wrap { gap: 6px; padding: 0 10px; } .top nav a.signin { font-size: 13px; padding: 9px 11px; } .brand { font-size: 17px; } .brand .brand-badge .bb-play { width: 28px; height: 22px; } .brand .brand-badge .bb-name { font-size: 1rem; padding: 0 5px 0 1px; } }
