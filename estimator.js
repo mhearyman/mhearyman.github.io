@@ -249,6 +249,6 @@
     root.appendChild(el("div", { class: "planner-actions" }, [el("button", { class: "btn ghost", onclick: function () { go(2); } }, "Change my answers"),
       el("button", { class: "btn ghost", onclick: function () { st.counts = {}; st.players = {}; go(0); } }, "Start over")]));
   }
-  var SIGNUP = "https://bluetube-production-60319953.up.railway.app/login?signup=1";
+  var SIGNUP = "https://bluetube.family/login?signup=1";
   render();
 })();
